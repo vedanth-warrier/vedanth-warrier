@@ -1,6 +1,6 @@
 # Vedanth Warrier
 
-Third-year Aerospace Engineering and Mathematics student at UNSW (WAM 90.00).
+Third-year Aerospace Engineering student at UNSW (WAM 90.00).
 
 ## Resume
 [View Resume (PDF)](RESUME.pdf)
